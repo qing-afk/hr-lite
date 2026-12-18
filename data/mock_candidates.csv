@@ -1,0 +1,9 @@
+name,phone,email,skills,years
+张三,13800000001,zhangsan@example.com,"Python,SQL",2
+李四,13800000002,lisi@example.com,"Java,Linux",3
+,13800000003,empty_name@example.com,"Python",1
+王五,12345,bad_phone@example.com,"C++",2
+赵六,13800000001,dup_phone@example.com,"Python",1
+钱七,13800000007,bad_email, "SQL", -1
+孙八,13800000008,sunba@example.com,"",2
+周九,13800000009,zhoujiu@example.com,"Python,Postman",abc
